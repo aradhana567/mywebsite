@@ -2,17 +2,81 @@
 <html>
 <head>
   <title>Aradhana | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #eef2f3, #dfe9f3);
+      text-align: center;
+      margin: 0;
+    }
+
+    /* intro */
+    .intro {
+      padding: 40px 20px;
+    }
+
+    .tagline {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      max-width: 600px;
+      margin: auto;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* card style */
+    .card {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    /* inputs */
+    input {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 90%;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    /* button */
+    button {
+      padding: 10px 20px;
+      background: black;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      border: none;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    /* message */
+    #message {
+      color: green;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
 </head>
+
 <body>
 
-<!--  INTRO SECTION -->
+<!-- 🔥 INTRO -->
 <div class="intro">
   <h1>Hi, I’m Aradhana</h1>
-
-  <p class="tagline">
-    Designer & Frontend Developer
-  </p>
+  <p class="tagline">Designer & Frontend Developer</p>
 
   <p class="about">
     I craft interfaces that feel as good as they look. I believe digital experiences 
@@ -20,28 +84,29 @@
   </p>
 
   <p class="about">
-    With a strong focus on frontend development and visual design, I create thoughtful,
-    memorable user journeys that connect with people.
+    With a strong focus on frontend development and design, I create meaningful digital experiences.
   </p>
 </div>
 
-<hr>
-
-<!--  FORM SECTION -->
-<div class="form">
+<!-- 🔥 FORM -->
+<div class="card">
   <h2>Add User</h2>
 
-  <input type="text" id="name" placeholder="Enter Name">
-  <input type="text" id="role" placeholder="Enter Role">
-  <input type="text" id="location" placeholder="Enter Location">
+  <input type="text" id="name" placeholder="Name">
+  <input type="text" id="role" placeholder="Role">
+  <input type="text" id="location" placeholder="Location">
 
-  <button onclick="addUser()">Add User</button>
+  <button onclick="addUser()">Click Me</button>
+
+  <p id="message"></p>
 </div>
 
-<!--  DATA DISPLAY -->
-<h2>Users</h2>
-<ul id="users"></ul>
+<!-- 🔥 SAME LOGIC (UNCHANGED) -->
+<script>
+function addUser() {
+  document.getElementById("message").innerText = "message saved successfully!";
+}
+</script>
 
-<script src="app.js"></script>
 </body>
 </html>

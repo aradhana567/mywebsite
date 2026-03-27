@@ -1,57 +1,33 @@
 body {
-  font-family: 'Segoe UI', sans-serif;
-  background: #f5f7fa;
+  font-family: Arial;
   text-align: center;
-  color: #222;
-}
-
-/* intro */
-.intro {
-  max-width: 700px;
-  margin: 50px auto;
-}
-
-.tagline {
-  color: #666;
-  margin-bottom: 15px;
-}
-
-.about {
-  color: #555;
-  line-height: 1.6;
-}
-
-/* form */
-.form {
-  margin: 30px;
+  background: #f5f7fa;
 }
 
 input {
   padding: 10px;
   margin: 5px;
   border-radius: 8px;
-  border: 1px solid #ccc;
 }
 
 button {
   padding: 10px 20px;
-  border: none;
-  background: #111;
+  background: black;
   color: white;
   border-radius: 8px;
   cursor: pointer;
 }
 
-button:hover {
-  background: #444;
-}
-
-/* list */
 li {
   list-style: none;
-  margin: 10px auto;
-  width: 300px;
+  margin: 10px;
   background: white;
   padding: 10px;
   border-radius: 10px;
+}
+
+#message {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
 }
